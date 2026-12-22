@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1010" width="1560" height="1010" font-family="Segoe UI, Arial, sans-serif"><rect width="1560" height="1010" fill="#fff"/><text x="780" y="42" text-anchor="middle" font-size="26" fill="#222" font-weight="700">Cronómetro IPSC · Pico W · diagrama corregido</text>
+<polyline points="860,250 930,250 930,179" fill="none" stroke="#d11" stroke-width="3"/>
+<path d="M930 179 A9 9 0 0 1 930 161" fill="none" stroke="#d11" stroke-width="3"/>
+<polyline points="930,161 930,90" fill="none" stroke="#d11" stroke-width="3"/>
+<polyline points="250,200 70,200" fill="none" stroke="#d11" stroke-width="3"/>
+<polyline points="930,90 70,90 70,470 250,470" fill="none" stroke="#d11" stroke-width="3"/>
+<circle cx="70" cy="200" r="6" fill="#d11"/>
+<circle cx="930" cy="90" r="6" fill="#d11"/>
+<polyline points="930,90 1470,90 1470,331" fill="none" stroke="#d11" stroke-width="3"/>
+<path d="M1470 331 A9 9 0 0 1 1470 349" fill="none" stroke="#d11" stroke-width="3"/>
+<polyline points="1470,349 1470,450 1330,450" fill="none" stroke="#d11" stroke-width="3"/>
+<text x="400" y="80" text-anchor="middle" font-size="17" fill="#d11" font-weight="700">3V3 (sale del pin 36)</text>
+<polyline points="860,170 1010,170" fill="none" stroke="#e07b00" stroke-width="3"/>
+<circle cx="965" cy="170" r="6" fill="#e07b00"/>
+<polyline points="965,170 965,340 1510,340 1510,820 950,820" fill="none" stroke="#e07b00" stroke-width="3"/>
+<path d="M1050 155 V185 L1012 170 Z" fill="#222"/>
+<polyline points="1010,153 1010,187" fill="none" stroke="#222" stroke-width="3"/>
+<text x="1030" y="143" text-anchor="middle" font-size="15" fill="#222" font-weight="400">1N5817</text>
+<text x="1030" y="208" text-anchor="middle" font-size="14" fill="#222" font-weight="400">raya a VSYS</text>
+<polyline points="1050,170 1090,170" fill="none" stroke="#e07b00" stroke-width="3"/>
+<polyline points="1090,170 1130,152" fill="none" stroke="#222" stroke-width="3"/>
+<circle cx="1090" cy="170" r="6" fill="#222"/>
+<circle cx="1135" cy="170" r="6" fill="#222"/>
+<polyline points="1135,170 1190,170" fill="none" stroke="#e07b00" stroke-width="3"/>
+<text x="1112" y="143" text-anchor="middle" font-size="15" fill="#222" font-weight="400">Interruptor</text>
+<text x="1230" y="332" text-anchor="middle" font-size="17" fill="#e07b00" font-weight="700">VSYS</text>
+<rect x="1190" y="125" width="150" height="165" rx="8" fill="#e3f2fd" stroke="#222" stroke-width="2.5"/>
+<text x="1265" y="212" text-anchor="middle" font-size="20" fill="#222" font-weight="700">TP4056</text>
+<text x="1265" y="234" text-anchor="middle" font-size="14" fill="#222" font-weight="400">con protección</text>
+<text x="1198" y="176" text-anchor="start" font-size="17" fill="#222" font-weight="400">OUT+</text>
+<text x="1198" y="266" text-anchor="start" font-size="17" fill="#222" font-weight="400">OUT−</text>
+<text x="1332" y="176" text-anchor="end" font-size="17" fill="#222" font-weight="400">B+</text>
+<text x="1332" y="266" text-anchor="end" font-size="17" fill="#222" font-weight="400">B−</text>
+<polyline points="1190,260 1150,260 1150,275" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1137,275 1163,275" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1142,281 1158,281" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1147,287 1153,287" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1340,170 1400,170 1400,205" fill="none" stroke="#e07b00" stroke-width="3"/>
+<polyline points="1382,205 1418,205" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1391,214 1409,214" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1400,214 1400,260 1340,260" fill="none" stroke="#222" stroke-width="3"/>
+<text x="1424" y="200" text-anchor="start" font-size="20" fill="#222" font-weight="400">+</text>
+<text x="1350" y="310" text-anchor="start" font-size="15" fill="#222" font-weight="400">Li-ion 3,7 V</text>
+<rect x="600" y="130" width="260" height="610" rx="8" fill="#e8f5e9" stroke="#222" stroke-width="2.5"/>
+<text x="730" y="340" text-anchor="middle" font-size="20" fill="#222" font-weight="700">Raspberry Pi</text>
+<text x="730" y="366" text-anchor="middle" font-size="20" fill="#222" font-weight="700">Pico W</text>
+<text x="610" y="206" text-anchor="start" font-size="17" fill="#222" font-weight="400">4 · GP2</text>
+<text x="610" y="246" text-anchor="start" font-size="17" fill="#222" font-weight="400">5 · GP3</text>
+<text x="610" y="286" text-anchor="start" font-size="17" fill="#222" font-weight="400">6 · GP4</text>
+<text x="610" y="436" text-anchor="start" font-size="17" fill="#222" font-weight="400">13 · GND</text>
+<text x="610" y="476" text-anchor="start" font-size="17" fill="#222" font-weight="400">14 · GP10</text>
+<text x="610" y="516" text-anchor="start" font-size="17" fill="#222" font-weight="400">15 · GP11</text>
+<text x="610" y="556" text-anchor="start" font-size="17" fill="#222" font-weight="400">16 · GP12</text>
+<text x="610" y="696" text-anchor="start" font-size="17" fill="#222" font-weight="400">20 · GP15</text>
+<text x="850" y="176" text-anchor="end" font-size="17" fill="#222" font-weight="400">VSYS · 39</text>
+<text x="850" y="216" text-anchor="end" font-size="17" fill="#222" font-weight="400">GND · 38</text>
+<text x="850" y="256" text-anchor="end" font-size="17" fill="#222" font-weight="400">3V3 OUT · 36</text>
+<text x="850" y="436" text-anchor="end" font-size="17" fill="#222" font-weight="400">GP21 · 27</text>
+<text x="850" y="476" text-anchor="end" font-size="17" fill="#222" font-weight="400">GP20 · 26</text>
+<text x="850" y="516" text-anchor="end" font-size="17" fill="#222" font-weight="400">GP19 · 25</text>
+<text x="850" y="556" text-anchor="end" font-size="17" fill="#222" font-weight="400">GP18 · 24</text>
+<text x="850" y="596" text-anchor="end" font-size="17" fill="#222" font-weight="400">GP17 · 22</text>
+<polyline points="860,210 892,210 892,218" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="879,218 905,218" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="884,224 900,224" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="889,230 895,230" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="600,430 560,430 560,438" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="547,438 573,438" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="552,444 568,444" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="557,450 563,450" fill="none" stroke="#222" stroke-width="3"/>
+<rect x="250" y="160" width="190" height="160" rx="8" fill="#f3e5f5" stroke="#222" stroke-width="2.5"/>
+<text x="345" y="150" text-anchor="middle" font-size="19" fill="#222" font-weight="700">Encoder rotativo</text>
+<text x="432" y="206" text-anchor="end" font-size="17" fill="#222" font-weight="400">CLK</text>
+<polyline points="440,200 600,200" fill="none" stroke="#7b1fa2" stroke-width="3"/>
+<text x="432" y="246" text-anchor="end" font-size="17" fill="#222" font-weight="400">DT</text>
+<polyline points="440,240 600,240" fill="none" stroke="#7b1fa2" stroke-width="3"/>
+<text x="432" y="286" text-anchor="end" font-size="17" fill="#222" font-weight="400">SW</text>
+<polyline points="440,280 600,280" fill="none" stroke="#7b1fa2" stroke-width="3"/>
+<text x="258" y="206" text-anchor="start" font-size="17" fill="#222" font-weight="400">+</text>
+<text x="258" y="276" text-anchor="start" font-size="17" fill="#222" font-weight="400">GND</text>
+<polyline points="250,270 200,270 200,285" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="187,285 213,285" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="192,291 208,291" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="197,297 203,297" fill="none" stroke="#222" stroke-width="3"/>
+<rect x="250" y="430" width="190" height="190" rx="8" fill="#e0f2f1" stroke="#222" stroke-width="2.5"/>
+<text x="345" y="420" text-anchor="middle" font-size="19" fill="#222" font-weight="700">Micrófono INMP441</text>
+<text x="432" y="476" text-anchor="end" font-size="17" fill="#222" font-weight="400">SCK</text>
+<polyline points="440,470 600,470" fill="none" stroke="#00897b" stroke-width="3"/>
+<text x="432" y="516" text-anchor="end" font-size="17" fill="#222" font-weight="400">WS</text>
+<polyline points="440,510 600,510" fill="none" stroke="#00897b" stroke-width="3"/>
+<text x="432" y="556" text-anchor="end" font-size="17" fill="#222" font-weight="400">SD</text>
+<polyline points="440,550 600,550" fill="none" stroke="#00897b" stroke-width="3"/>
+<text x="258" y="476" text-anchor="start" font-size="17" fill="#222" font-weight="400">VDD</text>
+<text x="258" y="556" text-anchor="start" font-size="17" fill="#222" font-weight="400">GND</text>
+<text x="258" y="596" text-anchor="start" font-size="17" fill="#222" font-weight="400">L/R</text>
+<polyline points="250,550 150,550 150,585" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="137,585 163,585" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="142,591 158,591" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="147,597 153,597" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="250,590 205,590 205,550" fill="none" stroke="#222" stroke-width="3"/>
+<circle cx="205" cy="550" r="6" fill="#222"/>
+<circle cx="150" cy="550" r="6" fill="#222"/>
+<circle cx="150" cy="470" r="6" fill="#d11"/>
+<polyline points="150,470 150,505" fill="none" stroke="#d11" stroke-width="3"/>
+<polyline points="132,505 168,505" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="132,515 168,515" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="150,515 150,550" fill="none" stroke="#222" stroke-width="3"/>
+<text x="126" y="516" text-anchor="end" font-size="15" fill="#222" font-weight="400">100 nF</text>
+<rect x="1060" y="395" width="270" height="230" rx="8" fill="#fff8e1" stroke="#222" stroke-width="2.5"/>
+<text x="1195" y="385" text-anchor="middle" font-size="19" fill="#222" font-weight="700">OLED RGB 1,5″ (SSD1351)</text>
+<text x="1070" y="436" text-anchor="start" font-size="17" fill="#222" font-weight="400">RST</text>
+<polyline points="860,430 1060,430" fill="none" stroke="#1565c0" stroke-width="3"/>
+<text x="1070" y="476" text-anchor="start" font-size="17" fill="#222" font-weight="400">DC</text>
+<polyline points="860,470 1060,470" fill="none" stroke="#1565c0" stroke-width="3"/>
+<text x="1070" y="516" text-anchor="start" font-size="17" fill="#222" font-weight="400">DIN</text>
+<polyline points="860,510 1060,510" fill="none" stroke="#1565c0" stroke-width="3"/>
+<text x="1070" y="556" text-anchor="start" font-size="17" fill="#222" font-weight="400">CLK</text>
+<polyline points="860,550 1060,550" fill="none" stroke="#1565c0" stroke-width="3"/>
+<text x="1070" y="596" text-anchor="start" font-size="17" fill="#222" font-weight="400">CS</text>
+<polyline points="860,590 1060,590" fill="none" stroke="#1565c0" stroke-width="3"/>
+<text x="1322" y="456" text-anchor="end" font-size="17" fill="#222" font-weight="400">VCC</text>
+<text x="1322" y="566" text-anchor="end" font-size="17" fill="#222" font-weight="400">GND</text>
+<polyline points="1330,560 1380,560 1380,575" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1367,575 1393,575" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1372,581 1388,581" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="1377,587 1383,587" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="600,690 520,690 520,880 560,880" fill="none" stroke="#5d4037" stroke-width="3"/>
+<rect x="560" y="871" width="60" height="18" rx="8" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="590" y="865" text-anchor="middle" font-size="15" fill="#222" font-weight="400">1 kΩ</text>
+<polyline points="620,880 680,880" fill="none" stroke="#5d4037" stroke-width="3"/>
+<circle cx="697" cy="880" r="36" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M680 858V902" stroke="#222" stroke-width="5"/>
+<polyline points="680,870 712,852 712,820" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="680,890 712,908 712,935" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="699,935 725,935" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="704,941 720,941" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="709,947 715,947" fill="none" stroke="#222" stroke-width="3"/>
+<path d="M712 908 L698 907 L704 896 Z" fill="#222"/>
+<text x="742" y="900" text-anchor="start" font-size="16" fill="#222" font-weight="400">2N2222</text>
+<text x="720" y="846" text-anchor="start" font-size="14" fill="#222" font-weight="400">C</text>
+<text x="720" y="930" text-anchor="start" font-size="14" fill="#222" font-weight="400">E</text>
+<text x="664" y="872" text-anchor="end" font-size="14" fill="#222" font-weight="400">B</text>
+<polyline points="712,820 850,820" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="910,820 950,820" fill="none" stroke="#e07b00" stroke-width="3"/>
+<rect x="850" y="797" width="60" height="46" rx="8" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="880" y="826" text-anchor="middle" font-size="14" fill="#222" font-weight="400">PIEZO</text>
+<text x="880" y="786" text-anchor="middle" font-size="17" fill="#222" font-weight="700">Zumbador pasivo</text>
+<polyline points="810,820 810,880 850,880" fill="none" stroke="#222" stroke-width="3"/>
+<rect x="850" y="871" width="60" height="18" rx="8" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="880" y="865" text-anchor="middle" font-size="15" fill="#222" font-weight="400"></text>
+<text x="880" y="908" text-anchor="middle" font-size="15" fill="#222" font-weight="400">1 kΩ</text>
+<polyline points="910,880 950,880 950,820" fill="none" stroke="#e07b00" stroke-width="3"/>
+<circle cx="810" cy="820" r="6" fill="#222"/>
+<circle cx="950" cy="820" r="6" fill="#e07b00"/>
+<text x="1010" y="880" text-anchor="start" font-size="17" fill="#222" font-weight="400">• Todos los símbolos de tierra van unidos (GND).</text>
+<text x="1010" y="906" text-anchor="start" font-size="17" fill="#222" font-weight="400">• El punto indica unión; el arco, cruce sin contacto.</text>
+<text x="1010" y="932" text-anchor="start" font-size="17" fill="#222" font-weight="400">• Número junto a cada GPIO = pin físico del Pico.</text>
+<text x="1010" y="958" text-anchor="start" font-size="17" fill="#222" font-weight="400">• No omitas el diodo: protege la batería al usar USB.</text>
+<text x="1010" y="984" text-anchor="start" font-size="17" fill="#222" font-weight="400">• Carga la batería con el interruptor apagado.</text>
+<polyline points="67,880 93,880" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="72,886 88,886" fill="none" stroke="#222" stroke-width="3"/>
+<polyline points="77,892 83,892" fill="none" stroke="#222" stroke-width="3"/>
+<text x="105" y="892" text-anchor="start" font-size="17" fill="#222" font-weight="400">GND común</text>
+<polyline points="65,920 95,920" fill="none" stroke="#d11" stroke-width="3"/>
+<text x="105" y="926" text-anchor="start" font-size="17" fill="#222" font-weight="400">3V3 regulado</text>
+<polyline points="65,950 95,950" fill="none" stroke="#e07b00" stroke-width="3"/>
+<text x="105" y="956" text-anchor="start" font-size="17" fill="#222" font-weight="400">Batería / VSYS</text></svg>
